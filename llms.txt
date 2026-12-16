@@ -1,0 +1,50 @@
+# Aneela Mehboob
+
+> Aneela Mehboob is a Bachelor of Science in Computer Science (BSCS) graduate working as a web developer, AI frontend developer and technical SEO/AEO/GEO specialist. She is seeking Web Developer, AI Frontend Developer and Technical SEO/GEO roles or freelance projects focused on fast, accessible, search-discoverable digital products.
+
+Canonical profile: https://aneelamehboob.github.io/
+Last updated: December 2026
+GitHub activity: https://github.com/aneelamehboob
+
+## Contact
+- Email: am9000332@gmail.com
+- LinkedIn: https://www.linkedin.com/in/aneela-malik-651678426
+- GitHub: https://github.com/aneelamehboob
+- CV (PDF): https://aneelamehboob.github.io/assets/cv/Aneela_Mehboob_CV.pdf
+
+## Education
+- Bachelor of Science in Computer Science (BSCS), University of Education
+
+## Skills
+- Frontend and web engineering: HTML5, CSS3, JavaScript (ES6+), responsive UI/UX, semantic markup, static site architecture
+- Frameworks, languages and AI tooling: Next.js (App Router), Python, AI SDK workflows, AI coding assistants, prompt engineering, Git and GitHub
+- Technical SEO, AEO and GEO: technical SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Schema.org JSON-LD, XML sitemaps and robots.txt, llms.txt and backlink analysis
+- Blogging, CMS and content structure: blog publishing, content structuring, travel guide writing, on-page SEO basics, technical documentation
+
+## Featured Projects
+- [Velvet Bean, Next.js E-Commerce Web Application](https://aneelamehboob.github.io/#project-1-title): responsive storefront and product catalog built with the Next.js App Router, with a verified production build. Tools: Next.js, JavaScript, HTML5, CSS3, Git and GitHub.
+- [AEO, GEO and Technical SEO Content Architecture](https://aneelamehboob.github.io/#project-2-title): case study on answer-first content, GEO summaries, FAQ schema, Schema.org JSON-LD and E-E-A-T signals. Output: reusable AEO/GEO content templates and audit workflows.
+- [AI Agent and Interactive Web Interface Prototype](https://aneelamehboob.github.io/#project-3-title): frontend blueprint pairing AI assistant workflows with structured, scannable response layouts. Tools: Next.js, AI SDK, JavaScript, Python.
+
+## Learning Journey
+- 2024: Conference Certificate (academic/tech conference credential)
+- 2025: Internship Certificate (verified internship credential)
+- 2025 to 2026: web and AI frontend learning (HTML5, CSS3, JavaScript, Next.js, Python, AI SDK workflows, SEO/AEO/GEO)
+- 2026: BSCS completed; travel guide blog and search-ready portfolio published
+
+## Experience and Published Work
+- Travel Blog Creator and Content Publisher, Northern Pakistan Trips (2026): published a traveler's guide, ["How to Explore the Majesty of Northern Pakistan: Complete Traveler's Guide"](https://northernpakistantrips.site.je/2026/10/26/how-to-explore-the-majesty-of-northern-pakistan-complete-travelers-guide/).
+- Web and AI Frontend Learner / Builder, academic and personal portfolio work (2025 to 2026): static web structure, responsive styling and interactive UI in HTML5, CSS3 and JavaScript, alongside SEO/GEO concepts.
+
+## Honors and Milestones
+- BSCS Degree Completion (2026)
+- Live Travel Guide Blog Publication, Northern Pakistan Trips (2026)
+- Portfolio and Search Readiness Setup (2026): static portfolio with sitemap.xml, robots.txt and llms.txt
+
+## Credentials
+- Internship Certificate, verified internship credential (2025)
+- Conference Certificate, academic/tech conference credential (2024)
+
+## Languages
+- English: professional working proficiency
+- Urdu: native

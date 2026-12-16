@@ -1,0 +1,25 @@
+# robots.txt for https://aneelamehboob.github.io/
+# Search and AI crawlers are explicitly welcome.
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://aneelamehboob.github.io/sitemap.xml
